@@ -78,23 +78,23 @@ The program uses `student.dat` in the current working directory to save and load
 
 ### Adding and Displaying Student Records
 
-![Adding and displaying student records](screenshots/add_students.webp)
+![Adding and displaying student records](add_students.webp.png)
 
 ### Sorting Student Records
 
-![Sorting student records](screenshots/sort_students.webp)
+![Sorting student records](sort_students.webp.png)
 
 ### Modifying Student Details
 
-![Modifying student details](screenshots/modify_student.webp)
+![Modifying student details](modify_student.webp.png)
 
 ### Deleting Student Records
 
-![Deleting student records](screenshots/delete_student.webp)
+![Deleting student records](delete_student.webp.png)
 
 ### Saving and Loading Records
 
-![Saving and loading student records](screenshots/save_load_students.webp)
+![Saving and loading student records](save_student.webp.png)
 
 ## Learning Outcomes
 
