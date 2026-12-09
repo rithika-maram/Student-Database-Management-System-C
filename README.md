@@ -87,4 +87,4 @@ This project helped practice linked-list operations, pointer handling, dynamic m
 
 ## Author
 
-Add your name here.
+Rithika Maram
